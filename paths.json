@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/jkerkhoff/commvault-endtoend/language-masters/en:/",
+    "/content/jkerkhoff/commvault-endtoend/language-masters/en/:/en/",
+    "/content/jkerkhoff/commvault-endtoend/configuration:/.helix/config.json",
+    "/content/jkerkhoff/commvault-endtoend/metadata:/metadata.json",
+    "/content/jkerkhoff/commvault-endtoend/redirects:/redirects.json",
+    "/content/jkerkhoff/commvault-endtoend/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/jkerkhoff/commvault-endtoend/",
+    "/content/dam/jkerkhoff/commvault-endtoend/"
   ]
 }
